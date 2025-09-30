@@ -1,0 +1,152 @@
+/* Layout */
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 0.4px;
+}
+
+.empty {
+  padding: 3rem;
+  text-align: center;
+  color: #9aa0a6;
+  border: 1px dashed rgba(255,255,255,0.2);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.6em 1.1em;
+  font-size: 0.95em;
+  font-weight: 600;
+  background: rgba(255,255,255,0.06);
+  color: inherit;
+}
+.btn:hover {
+  border-color: #646cff;
+}
+.btn.primary {
+  background: linear-gradient(135deg, #6f74ff, #9a6dff);
+  border: none;
+  color: white;
+}
+.btn.primary:hover {
+  filter: brightness(1.05);
+}
+.btn.danger {
+  background: linear-gradient(135deg, #ff6f6f, #ff3d6e);
+  border: none;
+  color: white;
+}
+.btn.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+/* Cards */
+.bookmark-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+  transition: transform 0.15s ease, border-color 0.2s ease;
+}
+.bookmark-card:hover {
+  transform: translateY(-2px);
+  border-color: #646cff;
+}
+.bookmark-main {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  cursor: pointer;
+}
+.favicon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.3);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.favicon img { width: 24px; height: 24px; }
+.info h4 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+}
+.info p {
+  margin: 0;
+  color: #9aa0a6;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+.actions { display: flex; gap: 0.5rem; }
+
+/* Modal */
+.modal {
+  padding: 0;
+  border: none;
+  border-radius: 16px;
+  width: min(520px, 92vw);
+  background: transparent;
+}
+.modal::backdrop {
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(2px);
+}
+.modal-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+  border: 1px solid rgba(255,255,255,0.15);
+}
+.modal-title { margin: 0; font-size: 1.25rem; }
+.form-control { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-control label { font-weight: 600; font-size: 0.95rem; }
+.form-control input {
+  padding: 0.7rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(0,0,0,0.2);
+  color: inherit;
+}
+.error-text { color: #ff8da1; margin: 0.25rem 0 0; font-size: 0.9rem; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 0.5rem; }
