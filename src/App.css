@@ -15,6 +15,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
 }
 
 .header h1 {
@@ -124,6 +125,11 @@
   border-radius: 16px;
   width: min(520px, 92vw);
   background: transparent;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0; /* ensure consistent centering across browsers */
 }
 .modal::backdrop {
   background: rgba(0,0,0,0.55);
